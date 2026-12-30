@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="An educational project exploring a wearable patch for monitoring swallowing-related signals and silent aspiration risk." />
+  <title>Silent Aspiration | Wearable Monitoring Research</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Silent Aspiration home">SA<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">Overview</a>
+      <a href="#animation">Swallowing</a>
+      <a href="#evidence">Evidence</a>
+      <a href="#device">Patch</a>
+      <a href="#research">Research</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">BIO-ACOUSTIC + PIEZOELECTRIC WEARABLE RESEARCH</p>
+        <h1>When swallowing<br /><span>goes unnoticed.</span></h1>
+        <p class="hero-subtitle">Exploring a temporary, non-invasive neck patch that studies swallowing-related movement
+          and sound to help monitor silent aspiration risk.</p>
+        <a class="primary-link" href="#about">Explore the concept <span aria-hidden="true">↘</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="pulse pulse-one"></div>
+        <div class="pulse pulse-two"></div>
+        <div class="pulse pulse-three"></div>
+        <div class="hero-disc"><span>SA</span><small>MONITORING<br />CONCEPT</small></div>
+      </div>
+      <div class="hero-quote">
+        <span class="quote-mark">“</span>
+        <p>Wherever the art of medicine is loved, there is also a love of humanity.</p>
+        <small>Traditionally attributed to Hippocrates</small>
+      </div>
+    </section>
+
+    <section class="section-shell content-section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">01 / THE CONDITION</p>
+        <h2>Understanding <span>silent aspiration</span></h2>
+        <p class="section-lead">Aspiration occurs when food, liquid, saliva, or other material enters the airway instead
+          of travelling safely into the oesophagus.</p>
+      </div>
+      <div class="info-grid">
+        <article class="info-card">
+          <span class="step-number">01</span>
+          <h3>Normal swallowing</h3>
+          <p>During a typical swallow, the body coordinates several structures to guide food or liquid towards the
+            oesophagus and protect the airway.</p>
+        </article>
+        <article class="info-card">
+          <span class="step-number">02</span>
+          <h3>Airway protection</h3>
+          <p>The swallowing response involves coordinated movement, muscle activity, and airway-protective actions.</p>
+        </article>
+        <article class="info-card info-card-accent">
+          <span class="step-number">03</span>
+          <h3>Silent aspiration</h3>
+          <p>Material may enter the airway without an obvious cough or choking response. The absence of a visible
+            reaction does not confirm that swallowing was safe.</p>
+        </article>
+      </div>
+
+    </section>
+
+    <section class="section-shell evidence-section" id="evidence">
+      <div class="section-heading">
+        <p class="eyebrow">02 / WHY MONITORING MATTERS</p>
+        <h2>Evidence before <span>statistics</span></h2>
+        <p class="section-lead">A reliable year-by-year count of deaths specifically caused by silent aspiration is not
+          established in the material used for this project.</p>
+      </div>
+      <div class="mortality-card">
+        <div class="mortality-heading">
+          <div>
+            <p class="eyebrow">UNITED STATES · 10-YEAR SNAPSHOT</p>
+            <h3>Aspiration pneumonia deaths</h3>
+            <p>Annual deaths where aspiration pneumonia was recorded as the underlying cause, 2008–2017.</p>
+          </div>
+          <div class="chart-unit">DEATHS / YEAR</div>
+        </div>
+        <div class="chart-wrap">
+          <svg id="mortalityChart" class="mortality-chart" viewBox="0 0 900 330" role="img"
+            aria-label="Bar chart of annual US deaths with aspiration pneumonia as the underlying cause from 2008 to 2017"></svg>
+        </div>
+        <div class="chart-legend"><span><i></i> Annual deaths</span><span>United States · 2008–2017</span></div>
+        <div class="chart-data-note"><strong>Important:</strong> These figures describe deaths where aspiration
+          pneumonia was the underlying cause. They are <strong>not</strong> deaths specifically attributed to silent
+          aspiration; available mortality records do not isolate silent aspiration as a separate category.</div>
+        <p class="chart-source">Sources: <a href="https://whywedie.org/causes/aspiration-pneumonia" target="_blank"
+            rel="noopener noreferrer">annual US mortality data</a> and the <a
+            href="https://pubmed.ncbi.nlm.nih.gov/35099619/" target="_blank" rel="noopener noreferrer">peer-reviewed
+            mortality study</a>. Annual values shown for 2008–2017.</p>
+      </div>
+    </section>
+
+    <section class="section-shell device-section" id="device">
+      <div class="section-heading">
+        <p class="eyebrow">03 / THE PROPOSED DEVICE</p>
+        <h2>A temporary <span>wearable patch</span></h2>
+        <p class="section-lead">The concept combines different sensing channels to study swallowing-related movement,
+          muscle activity, and surface vibrations.</p>
+      </div>
+      <div class="device-layout">
+        <div class="device-visual-card">
+          <div class="device-topline"><span>CONCEPTUAL SYSTEM ARCHITECTURE</span><span>SELECT A COMPONENT</span></div>
+          <div class="device-diagram" role="group" aria-label="Interactive wearable patch component diagram">
+            <button class="device-node node-piezo" data-component="piezo" type="button"><span
+                class="node-symbol">P</span><b>Piezoelectric sensor</b><small>Movement channel</small></button>
+            <button class="device-node node-mic" data-component="mic" type="button"><span
+                class="node-symbol">A</span><b>Contact microphone</b><small>Acoustic channel</small></button>
+            <button class="device-node node-emg" data-component="emg" type="button"><span
+                class="node-symbol">E</span><b>sEMG electrodes</b><small>Muscle activity</small></button>
+            <svg class="connection-layer" viewBox="0 0 1000 600" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                <marker id="wireArrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+                  <path d="M0 0 L6 3 L0 6" fill="none" stroke="#438b7c" stroke-width="1.4" />
+                </marker>
+              </defs>
+              <path class="wire wire-piezo" d="M250 150 C390 150 420 300 750 450" marker-end="url(#wireArrow)" />
+              <path class="wire wire-mic" d="M750 150 L750 450" marker-end="url(#wireArrow)" />
+              <path class="wire wire-emg" d="M250 450 L750 450" marker-end="url(#wireArrow)" />
+            </svg>
+            <div class="device-core">
+              <div class="core-chip">ESP32</div><span>Signal acquisition<br />&amp; processing</span>
+            </div>
+          </div>
+          <div class="device-detail" aria-live="polite">
+            <span class="detail-label">COMPONENT INFORMATION</span>
+            <h3 id="componentTitle">Select a sensor</h3>
+            <p id="componentDescription">Choose one of the sensor blocks above to read its proposed role in the system.
+            </p>
+          </div>
+        </div>
+        <aside class="device-side">
+          <div class="side-stat"><span>01</span>
+            <h3>Non-invasive concept</h3>
+            <p>Designed as a removable adhesive patch placed externally on the neck.</p>
+          </div>
+          <div class="side-stat"><span>02</span>
+            <h3>Multimodal sensing</h3>
+            <p>Different channels may capture complementary aspects of a swallow.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section-shell research-section" id="research">
+      <div class="section-heading">
+        <p class="eyebrow">04 / EXPERIMENTAL RESEARCH</p>
+        <h2>Reading the <span>signals</span></h2>
+        <p class="section-lead">The following waveforms are illustrative examples to explain what each channel could
+          measure. They are not recordings from a participant or prototype.</p>
+      </div>
+      <div class="waveform-grid">
+        <article class="wave-card">
+          <div class="wave-card-head"><span>CHANNEL 01</span><span class="wave-type">MECHANICAL</span></div>
+          <h3>Piezoelectric response</h3>
+          <p>May respond to local deformation and movement associated with laryngeal motion.</p><svg class="wave-svg"
+            viewBox="0 0 320 100" role="img" aria-label="Illustrative piezoelectric waveform">
+            <path class="wave-axis" d="M8 50 H312" />
+            <path class="wave-gridline" d="M8 20 H312 M8 80 H312" />
+            <path class="wave-line wave-green"
+              d="M8 50 L38 50 L48 45 L58 54 L68 30 L78 70 L88 18 L98 80 L108 42 L118 53 L128 49 L158 50 L170 44 L180 58 L190 28 L200 69 L210 22 L220 76 L230 48 L312 50" />
+          </svg><small>Conceptual amplitude vs. time</small>
+        </article>
+        <article class="wave-card">
+          <div class="wave-card-head"><span>CHANNEL 02</span><span class="wave-type">ACOUSTIC</span></div>
+          <h3>Contact microphone</h3>
+          <p>May capture skin-surface vibrations and acoustic events around swallowing.</p><svg class="wave-svg"
+            viewBox="0 0 320 100" role="img" aria-label="Illustrative acoustic waveform">
+            <path class="wave-axis" d="M8 50 H312" />
+            <path class="wave-gridline" d="M8 20 H312 M8 80 H312" />
+            <path class="wave-line wave-blue"
+              d="M8 50 L32 50 L38 42 L42 58 L46 20 L50 80 L54 35 L58 67 L62 12 L66 85 L70 28 L74 72 L78 43 L82 55 L86 50 L115 50 L120 38 L124 64 L128 18 L132 82 L136 31 L140 69 L144 44 L148 52 L152 50 L312 50" />
+          </svg><small>Conceptual amplitude vs. time</small>
+        </article>
+        <article class="wave-card">
+          <div class="wave-card-head"><span>CHANNEL 03</span><span class="wave-type">BIOELECTRIC</span></div>
+          <h3>Surface EMG</h3>
+          <p>May reflect electrical activity from muscles involved in the swallowing process.</p><svg class="wave-svg"
+            viewBox="0 0 320 100" role="img" aria-label="Illustrative EMG waveform">
+            <path class="wave-axis" d="M8 50 H312" />
+            <path class="wave-gridline" d="M8 20 H312 M8 80 H312" />
+            <path class="wave-line wave-orange"
+              d="M8 50 L35 48 L42 54 L48 39 L54 65 L60 26 L66 74 L72 35 L78 60 L84 42 L90 56 L96 30 L102 68 L108 44 L114 53 L120 49 L150 50 L160 46 L166 57 L172 32 L178 70 L184 39 L190 62 L196 43 L202 54 L208 50 L312 50" />
+          </svg><small>Conceptual amplitude vs. time</small>
+        </article>
+      </div>
+      <div class="comparison-card">
+        <div class="subheading">
+          <p class="eyebrow">SIGNAL COMPARISON</p>
+          <h3>What could each channel contribute?</h3>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Channel</th>
+                <th>Physical source</th>
+                <th>Potential information</th>
+                <th>Possible interference</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Piezoelectric</td>
+                <td>Mechanical deformation</td>
+                <td>Movement-related changes</td>
+                <td>Patch placement, motion artefacts</td>
+              </tr>
+              <tr>
+                <td>Contact microphone</td>
+                <td>Surface vibration</td>
+                <td>Acoustic events and timing</td>
+                <td>Speech, ambient and clothing noise</td>
+              </tr>
+              <tr>
+                <td>Surface EMG</td>
+                <td>Muscle electrical activity</td>
+                <td>Swallow-related muscle activation</td>
+                <td>Electrode contact, cross-talk, movement</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="formula-area">
+        <div class="subheading">
+          <p class="eyebrow">BASIC SIGNAL CALCULATIONS</p>
+          <h3>From samples to measurements</h3>
+        </div>
+        <div class="formula-grid">
+          <article class="formula-card"><span>01 / SAMPLING</span>
+            <div class="formula">f<sub>s</sub> = N / T</div>
+            <p>Sampling frequency equals the number of samples divided by the recording duration.</p><small>Example:
+              1,000 samples in 2 s → 500 Hz.</small>
+          </article>
+          <article class="formula-card"><span>02 / NYQUIST LIMIT</span>
+            <div class="formula">f<sub>N</sub> = f<sub>s</sub> / 2</div>
+            <p>The theoretical Nyquist frequency is half the sampling frequency.</p><small>Example: 500 Hz sampling →
+              250 Hz Nyquist frequency.</small>
+          </article>
+          <article class="formula-card"><span>03 / PEAK-TO-PEAK</span>
+            <div class="formula">V<sub>pp</sub> = V<sub>max</sub> − V<sub>min</sub></div>
+            <p>Peak-to-peak voltage measures the difference between the maximum and minimum signal values.</p>
+            <small>Example: 2.8 V − 1.2 V = 1.6 V.</small>
+          </article>
+          <article class="formula-card"><span>04 / RMS</span>
+            <div class="formula">V<sub>RMS</sub> = √(ΣV<sub>i</sub>² / N)</div>
+            <p>Root mean square gives a measure of the signal's effective magnitude.</p><small>Example: values 1, 2, 2 V
+              → √3 ≈ 1.73 V.</small>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div><span class="footer-brand">SILENT ASPIRATION</span>
+      <p>Exploratory wearable sensing concept</p>
+    </div>
+    <p class="credit">Website designed by Sharon Chakraborty</p>
+    <a href="https://www.linkedin.com/in/sharon-chakraborty-350752440/" target="_blank" rel="noopener noreferrer">
+      Connect on LinkedIn
+    </a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
